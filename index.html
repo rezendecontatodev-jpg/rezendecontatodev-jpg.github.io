@@ -1,4 +1,4 @@
-[index.html](https://github.com/user-attachments/files/35769991/index.html)
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -103,7 +103,7 @@
                     <h3>Aprendendo e criando</h3>
 
                     <p>
-                        Sou estudante e tenho interesse em tecnologia,
+                        Sou estudante do curso de TI do IFRJ e tenho interesse em tecnologia,
                         desenvolvimento de sites e design digital.
                     </p>
 
@@ -239,41 +239,56 @@
                 <p class="destaque">Vamos conversar?</p>
                 <h2>Entre em contato</h2>
             </div>
+<form
+    class="formulario"
+    action="https://formsubmit.co/SEU_EMAIL"
+    method="POST">
 
-            <form class="formulario" action="#" method="post">
+    <!-- Assunto do e-mail -->
+    <input
+        type="hidden"
+        name="_subject"
+        value="Nova mensagem pelo meu portfólio">
 
-                <label for="nome">Nome:</label>
+    <!-- Nome -->
+    <label for="nome">Nome:</label>
+    <input
+        type="text"
+        id="nome"
+        name="name"
+        placeholder="Digite seu nome"
+        required>
 
-                <input
-                    type="text"
-                    id="nome"
-                    name="nome"
-                    placeholder="Digite seu nome"
-                    required>
+    <!-- E-mail -->
+    <label for="email">E-mail:</label>
+    <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="Digite seu e-mail"
+        required>
 
-                <label for="email">E-mail:</label>
+    <!-- Mensagem -->
+    <label for="mensagem">Mensagem:</label>
+    <textarea
+        id="mensagem"
+        name="message"
+        rows="5"
+        placeholder="Escreva sua mensagem"
+        required></textarea>
 
-                <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    placeholder="Digite seu e-mail"
-                    required>
+    <!-- Redirecionamento após envio -->
+    <input
+        type="hidden"
+        name="_next"
+        value="https://SEU-USUARIO.github.io/SEU-REPOSITORIO/">
 
-                <label for="mensagem">Mensagem:</label>
+    <!-- Botão de envio -->
+    <button type="submit" class="botao">
+        Enviar mensagem
+    </button>
 
-                <textarea
-                    id="mensagem"
-                    name="mensagem"
-                    rows="5"
-                    placeholder="Escreva sua mensagem"
-                    required></textarea>
-
-                <button type="submit" class="botao">
-                    Enviar mensagem
-                </button>
-
-            </form>
+</form>
 
         </section>
 
